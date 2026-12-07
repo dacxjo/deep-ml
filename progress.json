@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:29:34.414Z",
+  "generated_at": "2026-12-07T16:31:15.301Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -204,6 +204,17 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-07T16:29:33.710Z",
       "last_pushed_at": "2026-12-07T16:29:33.710Z"
+    },
+    "math:5": {
+      "kind": "math",
+      "id": "5",
+      "title": "Gradient Descent Updates",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/5",
+      "path": "math/0005-gradient-descent-updates",
+      "first_solved_at": "2026-12-07T16:31:14.677Z",
+      "last_pushed_at": "2026-12-07T16:31:14.677Z"
     }
   }
 }
